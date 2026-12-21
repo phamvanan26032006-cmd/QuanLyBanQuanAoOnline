@@ -1,0 +1,58 @@
+TEN DATABASE:
+QuanLyBanQuanAoOnline
+
+1. BANG DANHMUC
+- MaDM: INT - Khoa chinh
+- TenDM: NVARCHAR(100)
+
+2. BANG SANPHAM
+- MaSP: INT - Khoa chinh
+- TenSP: NVARCHAR(150)
+- MaDM: INT - Khoa ngoai
+- Size: NVARCHAR(10)
+- MauSac: NVARCHAR(30)
+- DonGia: DECIMAL(18,2)
+- SoLuong: INT
+- MoTa: NVARCHAR(500)
+
+3. BANG KHACHHANG
+- MaKH: INT - Khoa chinh
+- HoTen: NVARCHAR(100)
+- SDT: VARCHAR(15)
+- DiaChi: NVARCHAR(200)
+- Email: VARCHAR(100)
+
+4. BANG NHANVIEN
+- MaNV: INT - Khoa chinh
+- HoTen: NVARCHAR(100)
+- SDT: VARCHAR(15)
+- ChucVu: NVARCHAR(50)
+- Luong: DECIMAL(18,2)
+
+5. BANG TAIKHOAN
+- MaTK: INT - Khoa chinh
+- TenDangNhap: VARCHAR(50)
+- MatKhau: VARCHAR(255)
+- VaiTro: NVARCHAR(30)
+- MaNV: INT - Khoa ngoai
+
+6. BANG DONHANG
+- MaDH: INT - Khoa chinh
+- MaKH: INT - Khoa ngoai
+- NgayDat: DATETIME
+- DiaChiGiao: NVARCHAR(200)
+- TrangThai: NVARCHAR(50)
+
+7. BANG CHITIETDONHANG
+- MaCTDH: INT - Khoa chinh
+- MaDH: INT - Khoa ngoai
+- MaSP: INT - Khoa ngoai
+- SoLuong: INT
+- DonGia: DECIMAL(18,2)
+
+8. BANG HOADON
+- MaHD: INT - Khoa chinh
+- MaDH: INT - Khoa ngoai
+- NgayLap: DATETIME
+- TongTien: DECIMAL(18,2)
+- PhuongThucThanhToan: NVARCHAR(50)
