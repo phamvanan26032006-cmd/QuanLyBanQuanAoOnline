@@ -1,0 +1,59 @@
+USE QuanLyBanQuanAoOnline;
+GO
+
+-- THEM DANH MUC
+INSERT INTO DanhMuc(TenDM)
+VALUES
+(N'Ao thun'),
+(N'Quan jean'),
+(N'Ao khoac'),
+(N'Vay nu');
+
+-- THEM SAN PHAM
+INSERT INTO SanPham
+(TenSP, MaDM, Size, MauSac, DonGia, SoLuong, MoTa)
+VALUES
+(N'Ao thun nam', 1, N'L', N'Trang', 150000, 50, N'Ao cotton'),
+(N'Quan jean nam', 2, N'XL', N'Den', 250000, 30, N'Quan jean'),
+(N'Ao khoac nu', 3, N'M', N'Hong', 350000, 20, N'Ao khoac'),
+(N'Vay nu', 4, N'M', N'Do', 200000, 15, N'Vay thoi trang');
+
+-- THEM KHACH HANG
+INSERT INTO KhachHang(HoTen, SDT, DiaChi, Email)
+VALUES
+(N'Nguyen Van An', '0987654321',
+ N'Ha Noi', 'an@gmail.com'),
+(N'Tran Van Binh', '0912345678',
+ N'Thanh Hoa', 'binh@gmail.com');
+
+-- THEM NHAN VIEN
+INSERT INTO NhanVien(HoTen, SDT, ChucVu, Luong)
+VALUES
+(N'Le Van Nam', '0901234567',
+ N'Quan ly', 10000000);
+
+-- THEM TAI KHOAN
+INSERT INTO TaiKhoan
+(TenDangNhap, MatKhau, VaiTro, MaNV)
+VALUES
+('admin', '123456', N'Quan tri', 1);
+
+-- THEM DON HANG
+INSERT INTO DonHang
+(MaKH, DiaChiGiao, TrangThai)
+VALUES
+(1, N'Ha Noi', N'Dang xu ly');
+
+-- THEM CHI TIET DON HANG
+INSERT INTO ChiTietDonHang
+(MaDH, MaSP, SoLuong, DonGia)
+VALUES
+(1, 1, 2, 150000),
+(1, 2, 1, 250000);
+
+-- THEM HOA DON
+INSERT INTO HoaDon
+(MaDH, TongTien, PhuongThucThanhToan)
+VALUES
+(1, 550000, N'Tien mat');
+GO
